@@ -66,6 +66,24 @@ The saved model directories include the selected model implementation. Load them
 
 `train.py` seeds Python-compatible model initialization through Transformers before model construction and records all command-line and fixed training settings. Exact bitwise equality can still depend on PyTorch, CUDA, hardware, and deterministic-kernel settings.
 
+The corpus files retain the `*.train.txt` names from the [BabyLM 2026 Strict-Small dataset](https://huggingface.co/datasets/BabyLM-community/BabyLM-2026-Strict-Small). This is the detoxified 10M-token Strict-Small training set. The dataset is released under the MIT License. The Apache-2.0 code license in this repository applies only to this package's code and does not replace the dataset license.
+
+## Dataset Citation
+
+Use of the BabyLM 2026 Strict-Small dataset requires the following citation:
+
+```bibtex
+@misc{choshen2026babylmturns4papers,
+  title={BabyLM Turns 4: Call for Papers for the 2026 BabyLM Workshop},
+  author={Leshem Choshen and Ryan Cotterell and Mustafa Omer Gul and Jaap Jumelet and Tal Linzen and Aaron Mueller and Suchir Salhan and Raj Sanjay Shah and Alex Warstadt and Ethan Gotlieb Wilcox},
+  year={2026},
+  eprint={2602.20092},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2602.20092},
+}
+```
+
 ## Attribution and License
 
 The model implementations are modified and unmodified versions of the MoEP model released by Joonas Tapaninaho for reproducibility: https://github.com/Jtapsa/BabyLM-2025/tree/main
