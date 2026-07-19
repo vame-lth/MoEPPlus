@@ -23,7 +23,7 @@ import importlib
 
 
 PROJECT_ROOT = Path(__file__).resolve().parent
-AVAILABLE_MODELS = ("moep_unmodified", "moep_different_experts")
+AVAILABLE_MODELS = ("moep_unmodified", "moep_plus")
 
 
 class CheckpointingTrainer(Trainer):

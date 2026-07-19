@@ -3,7 +3,7 @@
 This package reproduces training for the two MoEP variants used in our BabyLM 2026 work:
 
 - `moep_unmodified`
-- `moep_different_experts`
+- `moep_plus`
 
 It is deliberately training-only. Evaluation pipelines, experiment aggregation, and multi-run orchestration are not included.
 
@@ -44,8 +44,8 @@ python train.py \
 
 ```bash
 python train.py \
-  --experiment_name moep_different_experts_seed42 \
-  --model_name moep_different_experts \
+  --experiment_name moep_plus_seed42 \
+  --model_name moep_plus \
   --seed 42
 ```
 
