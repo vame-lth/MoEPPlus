@@ -1,4 +1,4 @@
-# BabyLM 2026 MoEP Reproduction
+# BabyLM 2026 MoEPPlus Reproduction Repository
 
 This package reproduces training for the two MoEP variants used in our BabyLM 2026 work:
 
@@ -65,8 +65,6 @@ The saved model directories include the selected model implementation. Load them
 ## Reproducibility Notes
 
 `train.py` seeds Python-compatible model initialization through Transformers before model construction and records all command-line and fixed training settings. Exact bitwise equality can still depend on PyTorch, CUDA, hardware, and deterministic-kernel settings.
-
-The corpus files are expected to retain the `*.train.txt` names included in `data/babylm10m/`. Before publishing this repository, maintainers must add the official corpus source/version, attribution, and redistribution terms here. The Apache-2.0 code license does not by itself grant rights to redistribute the corpus.
 
 ## Attribution and License
 
